@@ -14,12 +14,22 @@ body {
     min-height: 100vh;
 }
 
+.header,
+.hero,
+.gallery {
+    padding: 16px 180px;
+}
+
+.header,
+.footer {
+    flex-grow: 0;
+    box-sizing: border-box;
+}
+
 .header {
     display: flex;
-    flex-grow: 0;
     justify-content: space-between;
     align-items: center;
-    padding: 16px 220px;
 }
 
 .logo {
@@ -42,13 +52,45 @@ a {
     color: #F9FAF8;
 }
 
-.middle {
+.hero {
+    flex-grow: 1;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero .description {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.hero .main {
+    font-weight: bold;
+    font-size: 48px;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 32px;
+    border-radius: 8px;
+    background: royalblue;
+    border: 1px solid royalblue;
+    color: white;
+}
+
+.hero img {
+    width: 500px;
+}
+
+.gallery {
     flex-grow: 1;
     background-color: white;
 }
+
 .footer {
-    flex-grow: 0;
-    height: 48px;
+    height: 72px;
     align-content: center;
     text-align: center;
 }
